@@ -1,0 +1,14 @@
+D:\Mohammed\Dev\Projects\.net\IEEE\bin\Debug\net10.0\IEEE.exe
+D:\Mohammed\Dev\Projects\.net\IEEE\bin\Debug\net10.0\IEEE.deps.json
+D:\Mohammed\Dev\Projects\.net\IEEE\bin\Debug\net10.0\IEEE.runtimeconfig.json
+D:\Mohammed\Dev\Projects\.net\IEEE\bin\Debug\net10.0\IEEE.dll
+D:\Mohammed\Dev\Projects\.net\IEEE\bin\Debug\net10.0\IEEE.pdb
+D:\Mohammed\Dev\Projects\.net\IEEE\obj\Debug\net10.0\IEEE.GeneratedMSBuildEditorConfig.editorconfig
+D:\Mohammed\Dev\Projects\.net\IEEE\obj\Debug\net10.0\IEEE.AssemblyInfoInputs.cache
+D:\Mohammed\Dev\Projects\.net\IEEE\obj\Debug\net10.0\IEEE.AssemblyInfo.cs
+D:\Mohammed\Dev\Projects\.net\IEEE\obj\Debug\net10.0\IEEE.csproj.CoreCompileInputs.cache
+D:\Mohammed\Dev\Projects\.net\IEEE\obj\Debug\net10.0\IEEE.dll
+D:\Mohammed\Dev\Projects\.net\IEEE\obj\Debug\net10.0\refint\IEEE.dll
+D:\Mohammed\Dev\Projects\.net\IEEE\obj\Debug\net10.0\IEEE.pdb
+D:\Mohammed\Dev\Projects\.net\IEEE\obj\Debug\net10.0\IEEE.genruntimeconfig.cache
+D:\Mohammed\Dev\Projects\.net\IEEE\obj\Debug\net10.0\ref\IEEE.dll
